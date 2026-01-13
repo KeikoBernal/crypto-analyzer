@@ -1,4 +1,3 @@
-```markdown
 # Crypto Analyzer - Sistema de Análisis de Criptomonedas
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
